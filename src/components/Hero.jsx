@@ -11,7 +11,7 @@ function Hero() {
           Deep Learning and Prompt Engineering.
         </p>
         <div className="hero-buttons">
-          <a href="/resume.pdf" className="button primary" target="_blank" rel="noreferrer">
+          <a href="Sutheshna A_Resume.pdf" className="button primary" target="_blank" rel="noreferrer">
             <FaDownload /> Download Resume
           </a>
           <a href="#contact" className="button secondary">
