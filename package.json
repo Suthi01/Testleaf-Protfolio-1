@@ -5,8 +5,9 @@
   "description": "AI-powered portfolio and resume web app for Sutheshna A",
   "type": "module",
   "scripts": {
+    "postinstall": "chmod +x ./node_modules/.bin/* 2>/dev/null || true",
     "dev": "vite",
-    "build": "vite build",
+    "build": "node node_modules/vite/bin/vite.js build",
     "preview": "vite preview"
   },
   "dependencies": {
