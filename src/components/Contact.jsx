@@ -13,28 +13,28 @@ function Contact() {
             <FaEnvelope />
             <div>
               <h4>Email</h4>
-              <p>sutheshna.ai@example.com</p>
+              <p>sutheshnaa@outlook.com</p>
             </div>
           </div>
           <div className="contact-item">
             <FaLinkedin />
             <div>
               <h4>LinkedIn</h4>
-              <p>linkedin.com/in/sutheshna</p>
+              <p>www.linkedin.com/in/sutheshna-arumugam</p>
             </div>
           </div>
           <div className="contact-item">
             <FaGithub />
             <div>
               <h4>GitHub</h4>
-              <p>github.com/yourusername</p>
+              <p>github.com/Suthi01</p>
             </div>
           </div>
           <div className="contact-item">
             <FaPhoneAlt />
             <div>
               <h4>Phone</h4>
-              <p>+91 98765 43210</p>
+              <p>+91 6383916603</p>
             </div>
           </div>
         </div>
